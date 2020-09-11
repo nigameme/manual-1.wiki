@@ -1,4 +1,3 @@
-Welcome to the manual-1 wiki!
 ## 自動化機能
 * [[卵受取＆孵化]]
 * [[バトルタワー]]
